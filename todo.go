@@ -10,3 +10,14 @@ type Todo struct {
 }
 
 type Todos []Todo
+
+func (todos *Todos) add(title string) {
+	todo := Todo{
+		Title:     title,
+		Completed: false,
+		UpdatedAt: nil,
+		CreatedAt: time.Now(),
+	}
+
+	*todos = append(*todos, todo)
+}
