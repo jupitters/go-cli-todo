@@ -17,10 +17,10 @@ type Todos []Todo
 
 func (todos *Todos) add(title string) {
 	todo := Todo{
-		Title:     title,
-		Completed: false,
-		UpdatedAt: nil,
-		CreatedAt: time.Now(),
+		Title:       title,
+		Completed:   false,
+		CompletedAt: nil,
+		CreatedAt:   time.Now(),
 	}
 
 	*todos = append(*todos, todo)
