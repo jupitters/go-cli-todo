@@ -8,4 +8,7 @@ func main() {
 	todos.add("Ir no mercado")
 
 	fmt.Printf("%v\n", todos)
+
+	todos.delete(1)
+	fmt.Printf("%+v", todos)
 }
