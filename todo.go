@@ -59,4 +59,6 @@ func (todos *Todos) toggle(index int) error {
 		completionTime := time.Now()
 		t[index].CompletedAt = &completionTime
 	}
+
+	return nil
 }
