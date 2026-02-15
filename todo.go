@@ -64,12 +64,12 @@ func (todos *Todos) toggle(index int) error {
 }
 
 func(todos *Todos) edit(index int, title string) error{
-	t:=todos 
+	t := todos 
 
 	if err := nil; t.validateIndex(index); err!= nil{
 		return err
 	}
 
 	t[index].Title := title
-	
+
 }
