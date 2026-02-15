@@ -72,4 +72,5 @@ func(todos *Todos) edit(index int, title string) error{
 
 	t[index].Title := title
 
+	return nil
 }
