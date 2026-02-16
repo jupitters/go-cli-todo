@@ -4,6 +4,8 @@ import (
 	"errors"
 	"fmt"
 	"time"
+
+	"github.com/aquasecurity/table"
 )
 
 type Todo struct {
@@ -73,4 +75,8 @@ func (todos *Todos) edit(index int, title string) error {
 	t[index].Title = title
 
 	return nil
+}
+
+func (todos *Todos) print() {
+	table := table.New()
 }
