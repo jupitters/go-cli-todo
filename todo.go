@@ -89,12 +89,12 @@ func (todos *Todos) print() {
 
 		if t.Completed {
 			completed = "Done"
-			if t.Completed != nil {
+			if t.CompletedAt != nil {
 				completedAt = t.CompletedAt.Format(time.RFC1123)
 			}
 		}
 
-		table.AddRow(strconv.Itoa(i), t.title, completed, t.CreatedAt.Format(time.RFC1123), completedAt)
+		table.AddRow(strconv.Itoa(i), t.Title, completed, t.CreatedAt.Format(time.RFC1123), completedAt)
 	}
 
 	table.Render()
