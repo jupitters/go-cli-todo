@@ -96,4 +96,6 @@ func (todos *Todos) print() {
 
 		table.AddRow(strconv.Itoa(i), t.title, completed, t.CreatedAt.Format(time.RFC1123), completedAt)
 	}
+
+	table.Render()
 }
