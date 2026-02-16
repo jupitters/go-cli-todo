@@ -3,6 +3,7 @@ package main
 import (
 	"errors"
 	"fmt"
+	"os"
 	"time"
 
 	"github.com/aquasecurity/table"
@@ -78,5 +79,7 @@ func (todos *Todos) edit(index int, title string) error {
 }
 
 func (todos *Todos) print() {
-	table := table.New()
+	table := table.New(os.Stdout)
+	table.SetRowLines(false)
+	table.SetHeaders("#", "Title", "Completed", "Created At", "Completed At")
 }
