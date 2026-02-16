@@ -83,11 +83,11 @@ func (todos *Todos) print() {
 	table := table.New(os.Stdout)
 	table.SetRowLines(false)
 	table.SetHeaders("#", "Title", "Completed", "Created At", "Completed At")
-	for i, t := range todos {
+	for i, t := range *todos {
 		completed := "X"
 		completedAt := ""
 
-		if t.completed {
+		if t.Completed {
 			completed = "Done"
 			if t.Completed != nil {
 				completedAt = t.CompletedAt.Format(time.RFC1123)
