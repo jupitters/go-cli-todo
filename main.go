@@ -5,6 +5,6 @@ func main() {
 	todos.add("Estudar Go")
 	todos.add("Ir no mercado")
 
-	todos.toggle(0)
+	todos.toggle(1)
 	todos.print()
 }
