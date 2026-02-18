@@ -3,11 +3,7 @@ package main
 import (
 	"errors"
 	"fmt"
-	"os"
-	"strconv"
 	"time"
-
-	"github.com/aquasecurity/table"
 )
 
 type Todo struct {
@@ -77,25 +73,4 @@ func (todos *Todos) edit(index int, title string) error {
 	t[index].Title = title
 
 	return nil
-}
-
-func (todos *Todos) print() {
-	table := table.New(os.Stdout)
-	table.SetRowLines(false)
-	table.SetHeaders("#", "Title", "Completed", "Created At", "Completed At")
-	for i, t := range *todos {
-		completed := "X"
-		completedAt := ""
-
-		if t.Completed {
-			completed = "Done"
-			if t.CompletedAt != nil {
-				completedAt = t.CompletedAt.Format(time.RFC1123)
-			}
-		}
-
-		table.AddRow(strconv.Itoa(i), t.Title, completed, t.CreatedAt.Format(time.RFC1123), completedAt)
-	}
-
-	table.Render()
 }
