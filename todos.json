@@ -2,18 +2,6 @@
     {
         "Title": "Estudar Go",
         "Completed": false,
-        "CreatedAt": "2026-02-17T11:07:00.5229175-03:00",
-        "CompletedAt": "2026-02-17T11:07:00.5229175-03:00"
-    },
-    {
-        "Title": "Ir no mercado",
-        "Completed": false,
-        "CreatedAt": "2026-02-17T11:07:00.5229175-03:00",
-        "CompletedAt": "2026-02-17T11:07:59.550748-03:00"
-    },
-    {
-        "Title": "Estudar Go",
-        "Completed": false,
         "CreatedAt": "2026-02-17T11:07:59.550748-03:00",
         "CompletedAt": null
     },
