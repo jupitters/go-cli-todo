@@ -54,6 +54,7 @@ func (cf *CmdFlags) Execute(todos *Todos) {
 		todos.toggle(cf.Toggle)
 	case cf.Del != -1:
 		todos.delete(cf.Del)
-
+	default:
+		fmt.Println("Invalid command")
 	}
 }
